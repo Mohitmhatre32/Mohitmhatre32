@@ -61,67 +61,53 @@ class MohitMhatre:
 
 <table width="100%">
   <tr>
-    <td width="25%" valign="top">
-      <h4>💻 Languages</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=c,cpp,java,py&theme=dark" /><br/>
-        <img src="https://skillicons.dev/icons?i=js,ts,php,solidity&theme=dark" />
-      </a>
-      <br/><br/>
-      <h4>🎨 Frontend</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" /><br/>
-        <img src="https://skillicons.dev/icons?i=html,css,materialui,threejs&theme=dark" />
-      </a>
+    <td width="50%" valign="top">
+      <strong>💻 Languages</strong><br/><br/>
+      <img width="100%" src="./assets/tech/languages.svg" alt="C, C++, Java, Python, JavaScript, TypeScript, PHP, Solidity" title="C, C++, Java, Python, JavaScript, TypeScript, PHP, Solidity" />
     </td>
-    <td width="25%" valign="top">
-      <h4>⚙️ Backend & Databases</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres&theme=dark" /><br/>
-        <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase&theme=dark" />
-      </a>
-      <br/><br/>
-      <h4>☁️ DevOps & Cloud</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux&theme=dark" />
-      </a>
+    <td width="50%" valign="top">
+      <strong>🎨 Frontend</strong><br/><br/>
+      <img width="100%" src="./assets/tech/frontend.svg" alt="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3, Material UI, Three.js" title="React, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3, Material UI, Three.js" />
     </td>
-    <td width="25%" valign="top">
-      <h4>🤖 AI/ML & Data Science</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
-      </a>
-      <br/>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="46" width="46" alt="NumPy"/>
-      &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="46" width="46" alt="Pandas"/>
-      <br/><br/>
-      <h4>🛠️ Tools & Testing</h4>
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" /><br/>
-        <img src="https://skillicons.dev/icons?i=githubactions,selenium,cypress,jest&theme=dark" />
-      </a>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>⚙️ Backend &amp; APIs</strong><br/><br/>
+      <img width="100%" src="./assets/tech/backend.svg" alt="FastAPI, Node.js, Express, Spring, Django, Flask, GraphQL, Socket.IO" title="FastAPI, Node.js, Express, Spring, Django, Flask, GraphQL, Socket.IO" />
     </td>
-    <td width="25%" valign="top">
-      <h4>⚡ Automation</h4>
-      <nobr>
-        <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="44" width="44" alt="n8n" title="n8n"/>
-        &nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/zapier/FF4A00" height="44" width="44" alt="Zapier" title="Zapier"/>
-      </nobr>
-      <br/><br/>
-      <h4>🧠 GenAI & Agents</h4>
-      <nobr>
-        <img src="https://cdn.simpleicons.org/langchain/ffffff" height="44" width="44" alt="LangChain" title="LangChain"/>
-        &nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/openai/ffffff" height="44" width="44" alt="OpenAI" title="Claude"/>
-      </nobr>
-      <br/>
-      <nobr>
-        <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="44" width="44" alt="Hugging Face" title="Hugging Face"/>
-        &nbsp;&nbsp;
-        <img src="https://cdn.simpleicons.org/ollama/ffffff" height="44" width="44" alt="Ollama" title="Ollama"/>
-      </nobr>
+    <td width="50%" valign="top">
+      <strong>🗄️ Databases</strong><br/><br/>
+      <img width="100%" src="./assets/tech/databases.svg" alt="PostgreSQL, MongoDB, MySQL, Supabase, Firebase, SQLite, Redis, MariaDB" title="PostgreSQL, MongoDB, MySQL, Supabase, Firebase, SQLite, Redis, MariaDB" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🤖 AI/ML &amp; Data Science</strong><br/><br/>
+      <img width="100%" src="./assets/tech/ai-ml.svg" alt="PyTorch, TensorFlow, scikit-learn, NumPy, pandas, Jupyter, OpenCV, Matplotlib" title="PyTorch, TensorFlow, scikit-learn, NumPy, pandas, Jupyter, OpenCV, Matplotlib" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧠 GenAI &amp; Agents</strong><br/><br/>
+      <img width="100%" src="./assets/tech/genai.svg" alt="LangChain, OpenAI, Hugging Face, Ollama, Claude, Gemini, Mistral AI, LangGraph" title="LangChain, OpenAI, Hugging Face, Ollama, Claude, Gemini, Mistral AI, LangGraph" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>☁️ DevOps &amp; Cloud</strong><br/><br/>
+      <img width="100%" src="./assets/tech/devops.svg" alt="Docker, AWS, Google Cloud, Linux, Kubernetes, NGINX, Vercel, Ubuntu" title="Docker, AWS, Google Cloud, Linux, Kubernetes, NGINX, Vercel, Ubuntu" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>⚡ Automation &amp; Events</strong><br/><br/>
+      <img width="100%" src="./assets/tech/automation.svg" alt="n8n, Zapier, GitHub Actions, Kafka, Airflow, Webhooks, Jenkins, Make" title="n8n, Zapier, GitHub Actions, Kafka, Airflow, Webhooks, Jenkins, Make" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🛠️ Developer Tools</strong><br/><br/>
+      <img width="100%" src="./assets/tech/developer.svg" alt="Git, GitHub, VS Code, IntelliJ IDEA, Bash, npm, Vite, Postman" title="Git, GitHub, VS Code, IntelliJ IDEA, Bash, npm, Vite, Postman" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>🧪 Testing &amp; QA</strong><br/><br/>
+      <img width="100%" src="./assets/tech/testing.svg" alt="Selenium, Cypress, Jest, Playwright, pytest, Mocha, Vitest, Swagger" title="Selenium, Cypress, Jest, Playwright, pytest, Mocha, Vitest, Swagger" />
     </td>
   </tr>
 </table>
