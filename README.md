@@ -1,3 +1,5 @@
+<img src="./assets/header.svg" width="100%" alt="Mohit Mhatre · AI and backend engineer based in Mumbai, India" />
+
 <table width="100%">
   <tr>
     <td width="58%" valign="middle">
@@ -124,6 +126,17 @@ class MohitMhatre:
   </tr>
 </table>
 
+## Selected projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**KA-CHOW**](https://github.com/Mohitmhatre32/KA-CHOW) | Connects code, requirements, and metrics so teams can trace how a system evolved. | AI agents, knowledge graphs |
+| [**GroundTruth**](https://github.com/Mohitmhatre32/GroundTruth) | Uses readings from groundwater sensors to forecast water levels and simulate policy changes. | Time series, predictive analytics |
+| [**VEGA**](https://github.com/Mohitmhatre32/VEGA) | Classifies terrain from satellite imagery using deep learning and spectral analysis. | Computer vision, remote sensing |
+| [**Logistics event streaming**](https://github.com/Mohitmhatre32/logistics-event-streaming) | Streams supply chain events from backend services to WebSocket clients. | Spring Boot, Kafka, MongoDB, WebSockets |
+
+---
+
 ### 📊 GitHub Stats
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&show_icons=true&theme=github_dark&hide_border=true" alt="Mohit Mhatre GitHub Stats Overview" />
@@ -136,7 +149,7 @@ class MohitMhatre:
 
 <div align="center">
   
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohitMhatre32&theme=react-dark&hide_border=true)
+![Activity Graph](./assets/contributions.svg)
 
 </div>
 <h2 align="center">🔥 GitHub Streak Stats</h2>
