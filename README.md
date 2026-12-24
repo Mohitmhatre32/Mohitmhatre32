@@ -1,54 +1,183 @@
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <br/>
+      <h1>Hey, I'm Mohit Mhatre 👋</h1>
+      <a href="https://git.io/typing-svg">
+        <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7B68EE&center=false&vCenter=true&width=520&lines=Building+Agentic+AI+%26+Generative+Pipelines;Crafting+Scalable+Backend+Systems;NASA+Space+Apps+%26+TECHNOVA+'26+AI+Winner;Technical+Lead+%40+DJS+ISACA;Zero-Trust+Cybersecurity+%26+Autonomous+SOAR" alt="Typing SVG" />
+      </a>
+      <br/><br/>
+      <p>
+        🚀 <strong>Technical Lead @ DJS ISACA</strong> &bull; Contributor @ <strong>GSSoC '26</strong><br/>
+        🎓 <strong>B.Tech CSE</strong> (IoT, Cyber Security & Blockchain, Honors in DS) @ <strong>DJSCE</strong><br/>
+        💡 Building <strong>Agentic Workflows</strong>, high-throughput microservices, and <strong>Zero-Trust security</strong> systems.
+      </p>
+      <p>
+        <a href="https://linkedin.com/in/mohitmhatre" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="38" width="38" alt="LinkedIn" title="Connect on LinkedIn" /></a>&nbsp;&nbsp;<a href="https://drive.google.com/file/d/1n1Yl4URR_ojcYMzHAWj2dfBkVRP8Wz-Z/view?usp=sharing" target="_blank"><img src="https://cdn.simpleicons.org/googledrive/7B68EE" height="38" width="38" alt="Resume" title="View Resume PDF" /></a>&nbsp;&nbsp;<a href="mailto:mohitmhatre107@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" height="38" width="38" alt="Email" title="Send an Email" /></a>
+      </p>
+      <br/>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="100%" alt="Developer Animation" style="max-width: 380px; border-radius: 12px;"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⚡ Who I Am
+
+```python
+class MohitMhatre:
+    role        = "Technical Lead @ DJS ISACA | Full Stack & AI Engineer"
+    education   = "B.Tech CSE (IoT, Cyber Security & Blockchain, Honors in DS) @ DJSCE"
+    academics   = "SGPA: 9.38 (Sem 3) | Diploma in Computer Eng: 94.06%"
+    location    = "Mumbai, India 🇮🇳"
+    
+    key_domains = [
+        "Generative & Agentic AI  →  Autonomous Multi-Agent Workflows · LLM Orchestration · RAG · Tool Calling",
+        "Scalable Backend & APIs  →  FastAPI · Node.js · PostgreSQL · WebSockets · Microservices",
+        "Machine Learning & Data  →  PyTorch · Transformers (BERT) · Time-Series (LSTM/ARIMA) · Scikit-Learn",
+        "Systems & Cyber Defense  →  Supply Chain Security · Android Forensics · Docker-First Architecture"
+    ]
+
+    currently_building = [
+        "Autonomous agentic pipelines with self-reflection and multi-tool reasoning",
+        "Enterprise-grade context-aware RAG systems and multimodal GenAI applications"
+    ]
+
+    open_source = [
+        "GirlScript Summer of Code (GSSoC 2026)",
+        "Elite Coders (ELSOC 2026)"
+    ]
+    
+    reach_me    = "mohitmhatre107@gmail.com"
+```
+  
+---
+## 🛠️ Tech Stack
+
+<table width="100%">
+  <tr>
+    <td width="25%" valign="top">
+      <h4>💻 Languages</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=c,cpp,java,py&theme=dark" /><br/>
+        <img src="https://skillicons.dev/icons?i=js,ts,php,solidity&theme=dark" />
+      </a>
+      <br/><br/>
+      <h4>🎨 Frontend</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap&theme=dark" /><br/>
+        <img src="https://skillicons.dev/icons?i=html,css,materialui,threejs&theme=dark" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <h4>⚙️ Backend & Databases</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres&theme=dark" /><br/>
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase,firebase&theme=dark" />
+      </a>
+      <br/><br/>
+      <h4>☁️ DevOps & Cloud</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux&theme=dark" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <h4>🤖 AI/ML & Data Science</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+      </a>
+      <br/>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="46" width="46" alt="NumPy"/>
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="46" width="46" alt="Pandas"/>
+      <br/><br/>
+      <h4>🛠️ Tools & Testing</h4>
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" /><br/>
+        <img src="https://skillicons.dev/icons?i=githubactions,selenium,cypress,jest&theme=dark" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <h4>⚡ Automation</h4>
+      <nobr>
+        <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="44" width="44" alt="n8n" title="n8n"/>
+        &nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/zapier/FF4A00" height="44" width="44" alt="Zapier" title="Zapier"/>
+      </nobr>
+      <br/><br/>
+      <h4>🧠 GenAI & Agents</h4>
+      <nobr>
+        <img src="https://cdn.simpleicons.org/langchain/ffffff" height="44" width="44" alt="LangChain" title="LangChain"/>
+        &nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/openai/ffffff" height="44" width="44" alt="OpenAI" title="Claude"/>
+      </nobr>
+      <br/>
+      <nobr>
+        <img src="https://cdn.simpleicons.org/huggingface/FFD21E" height="44" width="44" alt="Hugging Face" title="Hugging Face"/>
+        &nbsp;&nbsp;
+        <img src="https://cdn.simpleicons.org/ollama/ffffff" height="44" width="44" alt="Ollama" title="Ollama"/>
+      </nobr>
+    </td>
+  </tr>
+</table>
+
+### 📊 GitHub Stats
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&show_icons=true&theme=github_dark&hide_border=true" alt="Mohit Mhatre GitHub Stats Overview" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMhatre32&layout=compact&theme=github_dark&hide_border=true" alt="Mohit Mhatre Top Languages" />
+</div>
+<br/>
+
+
+## 📈 Contribution Graph
+
+<div align="center">
+  
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohitMhatre32&theme=react-dark&hide_border=true)
+
+</div>
+<h2 align="center">🔥 GitHub Streak Stats</h2>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=MohitMhatre32&theme=dark&hide_border=true" alt="GitHub Streak Stats" />
+</div>
+
+
+
 <div align="center">
 
-# Mohit Mhatre
-
-**Full-stack engineer building practical AI, backend, and security tools**
-
-Mumbai, India · Technical Lead at DJS ISACA · B.Tech CSE, DJSCE
-
-[Portfolio](https://mohitmhatre32-portfolio.vercel.app/) ·
-[LinkedIn](https://linkedin.com/in/mohitmhatre) ·
-[Resume](https://drive.google.com/file/d/1n1Yl4URR_ojcYMzHAWj2dfBkVRP8Wz-Z/view) ·
-[Email](mailto:mohitmhatre107@gmail.com)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6f42c1?style=flat-square&logo=vercel&logoColor=white)](https://mohitmhatre32-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohitmhatre)
-[![GitHub followers](https://img.shields.io/github/followers/Mohitmhatre32?style=flat-square&logo=github&label=Followers)](https://github.com/Mohitmhatre32)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohitmhatre107@gmail.com)
+<a href="https://github.com/MohitMhatre32">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/mohitmhatre">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40"/>
+</a>
+&nbsp;&nbsp;
+<a href="mailto:mohitmhatre107@gmail.com">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" width="40"/>
+</a>
 
 </div>
 
-I like turning real-world problems into software that is useful, understandable, and dependable. My interests span applied AI/ML, backend systems, and security, with a focus on building and contributing in the open.
-
-## Selected work
-
-- **[GroundTruth](https://github.com/Mohitmhatre32/GroundTruth)** — A groundwater evaluation and forecasting platform using DWLR data and predictive analytics, with policy-simulation capabilities.
-- **[Suraksha](https://github.com/Mohitmhatre32/Hack-a-sol-specter)** — An offline-first, multilingual UPI scam-detection PWA using on-device ML and FastAPI. The project description lists it as a Hack-A-Sol 5.0 Gov-Tech winner.
-- **[SecuScan](https://github.com/Mohitmhatre32/SecuScan)** — A local-first security-scanning workspace with a FastAPI backend, React/TypeScript interface, and integrations catalog.
-
-## Tools I use
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-## Open source
-
-I’m contributing through **GirlScript Summer of Code 2026** and **Elite Coders 2026**, and I’m interested in thoughtful projects where I can help with code, tests, documentation, and bug fixes. I’m especially interested in AI tooling, backend engineering, and security.
-
-[![GirlScript Summer of Code](https://img.shields.io/badge/GirlScript_Summer_of_Code-2026-ff69b4?style=flat-square)](https://github.com/Mohitmhatre32)
-[![Elite Coders](https://img.shields.io/badge/Elite_Coders-2026-6f42c1?style=flat-square)](https://github.com/Mohitmhatre32)
-
-## GitHub activity
+---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Mohitmhatre32/Mohitmhatre32/main/assets/contribution-graph.svg" alt="GitHub contributions over the last year" width="100%" />
-</div>
+  
+### 💭 Quote of the Day
+  
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-Generated from GitHub’s contribution calendar and refreshed weekly. [View my GitHub profile](https://github.com/Mohitmhatre32).
+### 👀 Profile Views
+  
+![](https://komarev.com/ghpvc/?username=MohitMhatre32&color=blueviolet&style=for-the-badge)
+
+---
+
+⭐️ **If you like my work, consider giving a star to my repositories!**
+
+
+</div>
