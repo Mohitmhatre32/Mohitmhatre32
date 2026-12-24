@@ -149,7 +149,7 @@ class MohitMhatre:
 
 <div align="center">
   
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohitmhatre32&amp;theme=github_dark" alt="Mohit Mhatre’s GitHub contribution trend over the past year" />
+  <img width="100%" src="./assets/activity.svg" alt="Mohit Mhatre’s GitHub contribution trend over the past year" />
 
 </div>
 <h2 align="center">🔥 GitHub Streak Stats</h2>
