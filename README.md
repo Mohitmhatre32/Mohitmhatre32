@@ -123,26 +123,33 @@ class MohitMhatre:
 
 ---
 
-### 📊 GitHub Stats
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&show_icons=true&theme=github_dark&hide_border=true" alt="Mohit Mhatre GitHub Stats Overview" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohitMhatre32&layout=compact&theme=github_dark&hide_border=true" alt="Mohit Mhatre Top Languages" />
-</div>
-<br/>
+## 📊 GitHub Analytics
 
+<div align="center">
+
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohitMhatre32&theme=tokyonight" alt="Profile details">
+
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohitMhatre32&theme=tokyonight" alt="GitHub stats">
+
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohitMhatre32&theme=tokyonight" alt="Repositories by language">
+
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohitMhatre32&theme=tokyonight" alt="Most-used commit languages">
+
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MohitMhatre32&theme=tokyonight" alt="Productive time">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&theme=tokyonight&hide_border=true" alt="GitHub stats overview">
+
+<img height="170em" src="https://github-readme-streak-stats.herokuapp.com?user=MohitMhatre32&theme=tokyonight&hide_border=true" alt="GitHub streak stats">
+
+</div>
+
+---
 
 ## 📈 Contribution Graph
 
-<div align="center">
-  
-  <img width="100%" src="./assets/activity.svg" alt="Mohit Mhatre’s GitHub contribution trend over the past year" />
-
-</div>
-<h2 align="center">🔥 GitHub Streak Stats</h2>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=MohitMhatre32&theme=dark&hide_border=true" alt="GitHub Streak Stats" />
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohitMhatre32&bg_color=0d1117&color=6aa9ff&line=ff6ec7&point=6aa9ff&area=true&hide_border=true" alt="GitHub contribution graph">
+</p>
 
 
 
