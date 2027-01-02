@@ -135,9 +135,9 @@ class MohitMhatre:
 
 <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MohitMhatre32&theme=tokyonight" alt="Most-used commit languages">
 
-<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MohitMhatre32&theme=tokyonight" alt="Productive time">
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MohitMhatre32&theme=tokyonight&timeZone=Asia%2FKolkata" alt="Productive time">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&theme=tokyonight&hide_border=true" alt="GitHub stats overview">
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MohitMhatre32&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats overview">
 
 <img height="170em" src="https://github-readme-streak-stats.herokuapp.com?user=MohitMhatre32&theme=tokyonight&hide_border=true" alt="GitHub streak stats">
 
